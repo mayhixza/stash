@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stash</title><link rel="stylesheet" href="style.css">
+<style>
+#auth{max-width:380px;margin:60px auto}
+.top{display:flex;gap:8px;align-items:center;padding:12px 16px;background:var(--p);border-bottom:1px solid var(--l);position:sticky;top:0;z-index:5;flex-wrap:wrap}
+.top b{font-size:18px}.top input{flex:1;min-width:160px;margin:0}
+.wrap{display:grid;grid-template-columns:220px 1fr;gap:16px;max-width:1100px;margin:0 auto;padding:16px}
+.side button{display:flex;justify-content:space-between;width:100%;background:none;color:var(--t);text-align:left;padding:6px 10px}
+.side button.on{background:var(--l);font-weight:600}.side h4{margin:14px 10px 4px;font-size:11px;text-transform:uppercase;color:var(--m)}
+.frow{display:flex;align-items:center}.frow button{flex:1}.tg{width:16px;flex:none;text-align:center;cursor:pointer;color:var(--m)}
+.item{background:var(--p);border:1px solid var(--l);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.item img{width:16px;height:16px;vertical-align:-2px;margin-right:6px}
+.item a{color:var(--a);text-decoration:none;font-weight:600}
+.item .acts{float:right}.item .acts button{padding:2px 8px;font-size:12px;margin-left:4px}
+.add{background:var(--p);border:1px solid var(--l);border-radius:10px;padding:10px;margin-bottom:12px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}}
+</style></head><body>
+<div id="auth" class="box" hidden></div>
+<div id="app" hidden>
+  <div class="top"><b>Stash</b><input id="q" type="search" placeholder="Search titles, URLs, notes, tags">
+    <select id="sort" title="Sort"><option value="new">Newest</option><option value="old">Oldest</option><option value="az">A → Z</option><option value="za">Z → A</option><option value="site">By site</option></select><button id="chk" class="sec" title="Visits your saved links to find broken ones (pages that are gone or unreachable). Nothing is deleted.">Check links</button><button id="plus" class="sec">+ Add</button><button id="imp" class="sec">Import</button><button id="exp" class="sec">Export</button><button id="out" class="sec">Sign out</button>
+    <input id="file" type="file" accept=".html,.htm" hidden></div>
+  <div class="wrap"><div class="side" id="side"></div><div><div id="addbox"></div><div id="list"></div></div></div>
+</div>
+<script src="common.js"></script><script src="library.js"></script></body></html>

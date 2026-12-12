@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Stash",
+  "version": "1.1",
+  "description": "Save sites with tags, folders and search. Synced to your own account.",
+  "permissions": ["activeTab", "storage", "contextMenus", "tabs"],
+  "host_permissions": ["https://*.supabase.co/*"],
+  "optional_host_permissions": ["<all_urls>"],
+  "action": { "default_popup": "popup.html", "default_title": "Save to Stash" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Ctrl+Shift+S", "mac": "Command+Shift+S" },
+      "description": "Save to Stash"
+    }
+  },
+  "background": { "service_worker": "background.js" }
+}
