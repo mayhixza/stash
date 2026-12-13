@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stash</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;text-align:center;margin:20vh 20px 0;color-scheme:light dark}</style></head>
+<body>
+<h1 id="h">Account confirmed ✓</h1>
+<p id="p">You can close this page and sign in to Stash.</p>
+<script>
+if (/error=/.test(location.hash + location.search)) {
+  document.getElementById('h').textContent = 'That link did not work';
+  document.getElementById('p').textContent = 'It may have expired or already been used. Try signing in to Stash. If you cannot, use "Resend confirmation email".';
+}
+history.replaceState(null, '', location.pathname);
+</script>
+</body></html>
